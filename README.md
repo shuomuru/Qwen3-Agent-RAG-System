@@ -182,25 +182,3 @@ Qwen3-Agent-RAG-System/
 
 
 ---
-
-## 📄 许可证
-
-本项目采用 [MIT License](LICENSE) 开源许可证。
-
----
-
-## 🙏 致谢
-
-- [Qwen](https://github.com/QwenLM/Qwen) - 通义千问大语言模型
-- [LangChain](https://github.com/langchain-ai/langchain) - LLM应用开发框架
-- [SiliconFlow](https://siliconflow.cn/) - 大模型API服务
-
----
-
-## 📮 联系与反馈
-
-如有问题或建议，欢迎提交 Issue 或联系团队成员。
-
----
-
-> ⭐ 如果这个项目对你有帮助，欢迎 Star 支持！
